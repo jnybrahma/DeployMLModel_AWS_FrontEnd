@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "dev": "node server.js",
-    "build": "next build",
-    "start": "next start",
-    "clear-all": "rimraf ./.cache ./.next ./node_modules ./package-lock.json"
-  },
+ "scripts": {
+  "dev": "node --openssl-legacy-provider server.js",
+  "build": "node --openssl-legacy-provider ./node_modules/.bin/next build",
+  "start": "node --openssl-legacy-provider ./node_modules/.bin/next start",
+  "clear-all": "rimraf ./.cache ./.next ./node_modules ./package-lock.json"
+},
   "browserslist": [
     ">0.2%",
     "not dead",
